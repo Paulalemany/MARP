@@ -1,0 +1,29 @@
+3
+4
+manzana 3
+platano 4
+tomate 2
+naranja 12
+6 
+C manzana 1
+C naranja 10
+C naranja 5
+Q
+P tomate 6
+Q
+3 
+kiwi 5 
+fresa 5 
+uva 3
+5
+Q
+C kiwi 2
+Q
+C fresa 2
+Q
+1 
+pera 2 
+3 
+Q
+C pera 3 
+Q
